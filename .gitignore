@@ -101,3 +101,20 @@ core.*
 *.swp
 *~
 .idea_modules/
+
+# Gradle metadata
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+build/
+
+# Maven metadata
+.mvn/
+.mvnw
+.mvnw.cmd
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
