@@ -1,4 +1,4 @@
-package com.sample;
+package com.sample.authz.web;
 
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.Path;
