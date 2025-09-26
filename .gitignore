@@ -22,3 +22,82 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# IDE files
+.idea/
+*.iml
+out/
+
+# Maven build output
+/target/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# Database files
+*.db
+*.sqlite
+
+# Additional archive formats
+*.7z
+*.gz
+*.bz2
+*.xz
+*.tgz
+*.tar
+
+# Node modules
+node_modules/
+
+# Quarkus dev files
+.quarkus/
+
+# Eclipse IDE
+.classpath
+.project
+.settings/
+.loadpath
+
+# NetBeans IDE
+nbproject/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Temporary files and folders
+*.tmp
+tmp/
+temp/
+
+# Heap dumps
+heapdump*
+*.hprof
+
+# Thread dumps
+threaddump*
+*.tdump
+
+# Core dumps
+core.*
+
+# Miscellaneous backup and old files
+*.bak
+*.old
+*.orig
+*.save
+*.backup
+
+# General editor swap/backup files
+*.swp
+*~
+.idea_modules/
