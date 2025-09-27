@@ -1,0 +1,16 @@
+<!doctype html>
+<meta charset="utf-8"><title>Login</title>
+<h2>Sign in</h2>
+<form method="post" action="/oauth2/authorize">
+    <label>Username <input name="username" required></label><br>
+    <label>Password <input name="password" type="password" required></label><br>
+    <input type="hidden" name="client_id" value="{{client_id}}">
+    <input type="hidden" name="redirect_uri" value="{{redirect_uri}}">
+    <input type="hidden" name="scope" value="{{scope}}">
+    <input type="hidden" name="state" value="{{state}}">
+    <input type="hidden" name="code_challenge" value="{{code_challenge}}">
+    <input type="hidden" name="code_challenge_method" value="{{code_challenge_method}}">
+    <input type="hidden" name="nonce" value="{{nonce}}">
+    <button type="submit">Sign in</button>
+</form>
+<p>Use <b>alice / password</b></p>

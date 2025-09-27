@@ -1,4 +1,4 @@
-package com.sample.authz.repo;
+package com.sample.authz.repository;
 
 import com.sample.authz.domain.Client;
 import io.quarkus.hibernate.orm.panache.PanacheRepository;

@@ -1,5 +1,5 @@
 INSERT INTO users(id, username, password_hash)
-VALUES (gen_random_uuid(), 'alice', '$2a$12$F91...bcrypt-hash...');
+VALUES (gen_random_uuid(), 'alice', '$2a$12$GrWROfXlERw.PHjauhyKd.VaE3Y3HM9yIgP3ARIFZS/RJXw/2ZWHe');
 
 INSERT INTO clients(id, client_id, client_secret, redirect_uris, grant_types, scopes,
                     token_endpoint_auth_method, require_pkce)
